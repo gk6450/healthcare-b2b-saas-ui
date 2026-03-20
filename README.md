@@ -54,7 +54,7 @@ Each module:
 - **Patient Management**: Grid/List view toggle, search, department/status filters, vitals display
 - **Notifications**: Service Worker registration, push notification support, in-app notification center
 
-### Bonus Features
+### Additional Features
 - **Micro-frontend architecture**: Modular boundaries with lazy loading
 - **Reusable component design**: shadcn/ui primitives + custom shared components
 - **Performance optimizations**: Code splitting, React.memo, debounced search, skeleton loading
